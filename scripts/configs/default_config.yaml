@@ -1,0 +1,32 @@
+# WindRider Default Configuration
+
+# Rocket Configuration
+rocket:
+  name: Calisto
+  mass: 14.426
+  radius: 0.0635
+  length: 1.380
+
+# Environment Configuration
+environment:
+  weather_mode: synthetic
+  reward_type: weighted
+  use_control_corrections: false
+  target_apogee: 3000.0
+  max_landing_distance: 2500.0
+
+# Training Configuration
+training:
+  algorithm: PPO
+  total_timesteps: 100000
+  learning_rate: 0.0003
+  n_steps: 2048
+  batch_size: 64
+  n_epochs: 10
+  gamma: 0.99
+  gae_lambda: 0.95
+
+# Evaluation Configuration
+evaluation:
+  n_episodes: 100
+  render: false

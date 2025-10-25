@@ -1,0 +1,11 @@
+# WindRider Evaluation Configuration
+
+evaluation:
+  n_episodes: 100
+  deterministic: true
+  render: false
+  save_trajectories: true
+
+environment:
+  weather_mode: synthetic
+  reward_type: weighted

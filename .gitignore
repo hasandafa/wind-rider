@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+agents/__pycache__/
+scripts/__pycache__/
+windrider/__pycache__/
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# Training logs
+logs/
+*.log
+
+# Model checkpoints
+checkpoints/
+models/
+*.zip
+*.h5
+
+# Jupyter Notebook checkpoints
+notebooks/.ipynb_checkpoints/
+
+# Results and outputs
+build/
+results/
+output/
+windrider.egg-info/
+dist/
+
+# Data (download via py download_data.py)
+data/

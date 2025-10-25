@@ -1,0 +1,14 @@
+# WindRider Training Configuration
+
+training:
+  algorithm: PPO
+  total_timesteps: 200000
+  learning_rate: 0.0003
+  n_steps: 2048
+  batch_size: 64
+  n_epochs: 10
+
+environment:
+  weather_mode: mixed
+  reward_type: shaped
+  use_control_corrections: false
